@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тортики &amp; Тістечка</title>
+  <link rel="stylesheet" href="lb7-8_Stelmashchuk.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="header">
+      <h1>Тортики <span class="amp">&amp;</span> Тістечка</h1>
+    </header>
+
+    <!-- радіо кнопки для фільтру без js -->
+    <input type="radio" name="category" id="filter-all" class="filter-radio" checked>
+    <input type="radio" name="category" id="filter-pie" class="filter-radio">
+    <input type="radio" name="category" id="filter-roll" class="filter-radio">
+    <input type="radio" name="category" id="filter-cheesecake" class="filter-radio">
+    <input type="radio" name="category" id="filter-pastry" class="filter-radio">
+    <input type="radio" name="category" id="filter-cake" class="filter-radio">
+
+    <main class="main-content">
+      <!-- фільтри -->
+      <aside class="sidebar">
+        <!-- блок калорій для пк -->
+        <div class="calorie-filter">
+          <p class="calorie-title">Калорії у порції</p>
+          <div class="range-track">
+            <span class="range-dot dot-left"></span>
+            <span class="range-dot dot-right"></span>
+          </div>
+          <p class="calorie-value">Від 0 до 400 кКал</p>
+        </div>
+
+        <!-- кнопки категорій -->
+        <div class="filter-buttons">
+          <label for="filter-pie" class="filter-btn btn-pie">
+            <span class="label-mobile">Пиріг</span>
+            <span class="label-desktop">Пиріг</span>
+          </label>
+          <label for="filter-roll" class="filter-btn btn-roll">
+            <span class="label-mobile">Рулет</span>
+            <span class="label-desktop">Рулет</span>
+          </label>
+          <label for="filter-cheesecake" class="filter-btn btn-cheesecake">
+            <span class="label-mobile">Сирник</span>
+            <span class="label-desktop">Сирники</span>
+          </label>
+          <label for="filter-pastry" class="filter-btn btn-pastry">
+            <span class="label-mobile">Тістечко</span>
+            <span class="label-desktop">Тістечко</span>
+          </label>
+          <label for="filter-cake" class="filter-btn btn-cake">
+            <span class="label-mobile">Торт</span>
+            <span class="label-desktop">Торт</span>
+          </label>
+          <label for="filter-all" class="filter-btn btn-reset">Скинути фільтр</label>
+        </div>
+      </aside>
+
+      <!-- картки рецептів -->
+      <section class="gallery">
+        <article class="card cake">
+          <div class="card-top">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=80" alt="Торт Сметанковий">
+            </div>
+            <div class="card-info">
+              <span class="card-type">Торт:</span>
+              <h2 class="card-title">Сметанковий</h2>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <p class="card-calories">Калорії у порції 265 кКал</p>
+          </div>
+        </article>
+
+        <article class="card pastry">
+          <div class="card-top">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1587668178277-295251f900ce?auto=format&fit=crop&w=500&q=80" alt="Тістечко Мафін">
+            </div>
+            <div class="card-info">
+              <span class="card-type">Тістечко:</span>
+              <h2 class="card-title">Мафін</h2>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <p class="card-calories">Калорії у порції 305 кКал</p>
+          </div>
+        </article>
+
+        <article class="card cheesecake">
+          <div class="card-top">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1565299543923-37dd37887442?auto=format&fit=crop&w=500&q=80" alt="Сирники Три ягоди">
+            </div>
+            <div class="card-info">
+              <span class="card-type">Сирники:</span>
+              <h2 class="card-title">Три ягоди</h2>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <p class="card-calories">Калорії у порції 450 кКал</p>
+          </div>
+        </article>
+
+        <article class="card cake">
+          <div class="card-top">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=500&q=80" alt="Торт Смачний">
+            </div>
+            <div class="card-info">
+              <span class="card-type">Торт:</span>
+              <h2 class="card-title">Смачний</h2>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <p class="card-calories">Калорії у порції 523 кКал</p>
+          </div>
+        </article>
+
+        <article class="card roll">
+          <div class="card-top">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=80" alt="Рулет Святковий">
+            </div>
+            <div class="card-info">
+              <span class="card-type">Рулет:</span>
+              <h2 class="card-title">Святковий</h2>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <p class="card-calories">Калорії у порції 380 кКал</p>
+          </div>
+        </article>
+
+        <article class="card pie">
+          <div class="card-top">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1535920527002-b35e96722eb9?auto=format&fit=crop&w=500&q=80" alt="Пиріг Свято у бабусі">
+            </div>
+            <div class="card-info">
+              <span class="card-type">Пиріг:</span>
+              <h2 class="card-title">Свято у бабусі</h2>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <p class="card-calories">Калорії у порції 298 кКал</p>
+          </div>
+        </article>
+
+        <article class="card cake">
+          <div class="card-top">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=500&q=80" alt="Торт Ведмедик">
+            </div>
+            <div class="card-info">
+              <span class="card-type">Торт:</span>
+              <h2 class="card-title">Ведмедик</h2>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <p class="card-calories">Калорії у порції 600 кКал</p>
+          </div>
+        </article>
+
+        <article class="card pastry">
+          <div class="card-top">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?auto=format&fit=crop&w=500&q=80" alt="Тістечко Живі квіти">
+            </div>
+            <div class="card-info">
+              <span class="card-type">Тістечко:</span>
+              <h2 class="card-title">Живі квіти</h2>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <p class="card-calories">Калорії у порції 438 кКал</p>
+          </div>
+        </article>
+
+        <article class="card pastry">
+          <div class="card-top">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=500&q=80" alt="Тістечко Лимонне з маком">
+            </div>
+            <div class="card-info">
+              <span class="card-type">Тістечко:</span>
+              <h2 class="card-title">Лимонне з маком</h2>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <p class="card-calories">Калорії у порції 348 кКал</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- футер -->
+    <footer class="footer">
+      <div class="footer-contacts">
+        <span class="contacts-label">Контакти:</span>
+        <a href="mailto:tortik@smakota.ua" class="contacts-email">
+          <span class="mail-icon">&#9993;</span>tortik@smakota.ua
+        </a>
+      </div>
+      <div class="footer-copyright">
+        &copy; 2019 Smakota
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
